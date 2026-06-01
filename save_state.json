@@ -1,0 +1,23 @@
+{
+    "world": [
+        [
+            "Grass",
+            "Grass",
+            "Grass"
+        ],
+        [
+            "Grass",
+            "Grass",
+            "Grass"
+        ],
+        [
+            "Grass",
+            "Grass",
+            "Grass"
+        ]
+    ],
+    "resources": {
+        "Grass": 36,
+        "Wood": 36
+    }
+}

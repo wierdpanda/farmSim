@@ -1,0 +1,44 @@
+import from other files so main page code is clean and neat 
+example
+
+
+
+import json
+import os
+
+
+# =====================
+# FILE SETTINGS
+# =====================
+SAVE_FILE = "save_state.json"
+
+# =====================
+#clear data promt
+# =====================
+import clear_data
+
+
+# =====================
+#load + save prompt
+# =====================
+import save_load_data
+
+# =====================
+# ACTIONS
+# =====================
+def harvest(entity, resources):
+    resources[entity] += 1
+
+def plant(entity):
+    return entity
+
+
+# ==============================
+# ONE WORLD TICK
+# ==============================
+import one_world_tick
+
+etc.
+
+
+
